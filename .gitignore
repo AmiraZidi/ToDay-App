@@ -1,0 +1,5 @@
+
+# Secrets: keep env files out of git
+.env
+.env.*
+!.env.example
